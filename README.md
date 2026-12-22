@@ -3,63 +3,63 @@
 **FUSION 2026 | 24-Hours Hardware Hackathon**  
 **KPR Institute of Engineering and Technology**  
 **Theme:** Smart Campus and Buildings  
-**Dates:** 4–5 December 2026
+**Event dates:** 4–5 December 2026
 
-## About the Project
+## Project Overview
 
-SmartGuard is a prototype for monitoring water quality using an ESP32 microcontroller and water-quality sensors. The prototype uses:
+SmartGuard is an educational IoT prototype that explores water-quality monitoring using an ESP32 development board, a turbidity sensor, and a total dissolved solids (TDS) sensor.
 
-- **Turbidity sensor** – detects changes in water clarity.
-- **TDS sensor** – provides readings related to the total dissolved solids in water.
-- **ESP32 development board** – serves as the main controller.
+The project was demonstrated at FUSION 2026. During the demonstration, the turbidity sensor responded to changes in water clarity, while the TDS sensor provided readings associated with dissolved-solids content.
 
-The prototype was demonstrated during FUSION 2026.
+## System at a Glance
 
-## Demonstration
+| Component | Purpose |
+|---|---|
+| ESP32 development board | Main controller |
+| Turbidity sensor | Detects changes associated with water clarity |
+| TDS sensor | Provides readings associated with total dissolved solids |
 
-During the demonstration, the turbidity sensor responded to changes in water clarity, and the TDS sensor provided dissolved-solids-related readings.
+The exact pin mapping, electrical connections, and firmware implementation are intentionally not stated here because a verified circuit diagram and source-code listing have not been added to the repository.
 
-> This repository describes a prototype demonstration. It does not claim certified water-potability testing, calibrated laboratory accuracy, or continuous field deployment.
+## Repository Guide
 
-## Hardware
+- [Project details](docs/PROJECT_DETAILS.md) – background, objectives, system overview, and constraints.
+- [Hardware components](hardware/COMPONENTS.md) – component roles and implementation notes.
+- [Demonstration and limitations](docs/DEMO_AND_LIMITATIONS.md) – what was demonstrated and what is not claimed.
+- [Future enhancements](docs/FUTURE_ENHANCEMENTS.md) – proposed next steps.
+- [Photos](photos/README.md) – instructions for adding real prototype and event photographs.
 
-- ESP32 development board
-- Turbidity sensor
-- TDS sensor
-- Jumper wires and basic prototyping accessories
-- USB connection / power source
+## Current Prototype Status
 
-## Repository Contents
+<details>
+<summary>Confirmed demonstration observations</summary>
 
-- `README.md` – project overview and demonstration summary
-- `docs/` – project documentation
-- `hardware/` – component notes and system overview
-- `photos/` – prototype and event photographs (to be added)
+- The turbidity sensor responded to changes in water clarity.
+- The TDS sensor produced dissolved-solids-related readings.
 
-## Limitations
+</details>
 
-- Sensor readings require calibration and validation against suitable reference instruments before quantitative use.
-- The prototype is not a certified drinking-water safety system.
-- Only the functions confirmed during the demonstration are described here.
+This repository documents a prototype demonstration. It does not claim certified drinking-water testing, validated laboratory accuracy, or continuous field deployment.
 
-## Future Improvements
+## Important Limitations
 
-- Calibrate sensors against reference instruments.
-- Add data logging and a live monitoring dashboard.
-- Evaluate long-term stability and repeatability.
-- Consider alerts and connectivity improvements after validating the sensing subsystem.
+- Turbidity and TDS readings alone cannot establish whether water is safe to drink.
+- Quantitative use requires calibration and validation against suitable reference instruments.
+- Sensor outputs may be affected by sample conditions, temperature, module variation, and electrical noise.
+- The current prototype should not be treated as a certified water-safety device.
 
-## Event
+## Future Work
 
-**FUSION 2026 – 24-Hours Hardware Hackathon**  
-KPR Institute of Engineering and Technology  
-4–5 December 2026
+The proposed development path includes sensor calibration, repeatability testing, timestamped data logging, a monitoring dashboard, and improved enclosure and electrical protection. These are future enhancements, not completed features.
 
-## Author
+## Event and Author
 
-**Nivedita S**  
-I AM-B
+**Event:** FUSION 2026 – 24-Hours Hardware Hackathon  
+**Institution:** KPR Institute of Engineering and Technology  
+**Theme:** Smart Campus and Buildings  
+**Participant:** Nivedita S  
+**Class/section in project material:** I AM-B
 
 ---
 
-*Prepared as a project portfolio record of the SmartGuard prototype demonstrated at FUSION 2026.*
+*Prepared as a portfolio record of the SmartGuard prototype demonstrated at FUSION 2026.*
