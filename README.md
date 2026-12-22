@@ -11,6 +11,12 @@ SmartGuard is an educational IoT prototype that explores water-quality monitorin
 
 The project was demonstrated at FUSION 2026. During the demonstration, the turbidity sensor responded to changes in water clarity, while the TDS sensor provided readings associated with dissolved-solids content.
 
+## Prototype Photograph
+
+![SmartGuard prototype setup](photos/smartguard-prototype.jpg)
+
+*Prototype setup photograph. The embedded GPS map, precise location, and capture-time overlay from the source photograph have been cropped out before publication.*
+
 ## System at a Glance
 
 | Component | Purpose |
@@ -27,7 +33,7 @@ The exact pin mapping, electrical connections, and firmware implementation are i
 - [Hardware components](hardware/COMPONENTS.md) – component roles and implementation notes.
 - [Demonstration and limitations](docs/DEMO_AND_LIMITATIONS.md) – what was demonstrated and what is not claimed.
 - [Future enhancements](docs/FUTURE_ENHANCEMENTS.md) – proposed next steps.
-- [Photos](photos/README.md) – instructions for adding real prototype and event photographs.
+- [Photos](photos/README.md) – project photo and guidance for adding additional event photographs.
 
 ## Current Prototype Status
 
